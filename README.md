@@ -1,16 +1,14 @@
-## Hi there 👋
+### hi, i'm judy ☆
 
-<!--
-**judyleeisme/judyleeisme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+UX research & strategy lead. i study what makes people feel at home (in products, places & with each other) and build AI tools for the fun of it.
 
-Here are some ideas to get you started:
+**things i've built**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+★ [Queryable UX Research Repository](https://github.com/judyleeisme/queryable-ux-research-repository): your research, queryable by your whole company<br>
+★ [Morning Email Brief](https://github.com/judyleeisme/morning-email-brief): one email to start your day
+
+**find me**
+
+[No Place Like Home](https://judyleeisme.substack.com) (my substack) · [Instagram](https://instagram.com/judyleeisme) · [LinkedIn](https://www.linkedin.com/in/judysangeunlee/)
+
+*go build, judy*
