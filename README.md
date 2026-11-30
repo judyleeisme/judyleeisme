@@ -11,4 +11,6 @@ UX research & strategy lead. i study what makes people feel at home (in products
 
 [No Place Like Home](https://judyleeisme.substack.com) (my substack) · [Instagram](https://instagram.com/judyleeisme) · [LinkedIn](https://www.linkedin.com/in/judysangeunlee/)
 
-*go build, judy*
+always looking for dope people to build and host with<br>
+let's get it,<br>
+xo judy
