@@ -1,6 +1,6 @@
 ### hi, i'm judy ☆
 
-UX research & strategy lead. i study what makes people feel at home (in products, places, & with each other) and like to build things for fun.
+UX research & strategy lead. i study what makes people feel at home (in products, places, & with each other) and i like to build things for fun.
 
 i'm a big fan of living close to LAX, stone fruit, 19th cent gothic literature, beachside runs, genre-less playlists, co-creating game plans, celebrating birthdays, & people with a shared bias for seeing the best in others.
 
